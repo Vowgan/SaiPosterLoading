@@ -1,6 +1,6 @@
 {
 	"0": { "name": "mark", "isVisible": true },
-	"1": { "name": "john", "isVisible": true },
+	"1": { "name": "john", "isVisible": false },
 	"2": { "name": "ankm", "isVisible": true },
 	"3": { "name": "jean", "isVisible": true },
 	"4": { "name": "carl", "isVisible": true },
