@@ -1,12 +1,12 @@
 {
-	"0": { "name": "mark", "showImage": true },
-	"1": { "name": "john", "showImage": true },
-	"2": { "name": "ankm", "showImage": true },
-	"3": { "name": "jean", "showImage": true },
-	"4": { "name": "carl", "showImage": true },
-	"5": { "name": "kram", "showImage": true },
-	"6": { "name": "lark", "showImage": true },
-	"7": { "name": "johb", "showImage": true },
-	"8": { "name": "yolk", "showImage": true },
-	"9": { "name": "wurb", "showImage": true }
+	"0": { "name": "mark", "isVisible": true },
+	"1": { "name": "john", "isVisible": true },
+	"2": { "name": "ankm", "isVisible": true },
+	"3": { "name": "jean", "isVisible": true },
+	"4": { "name": "carl", "isVisible": true },
+	"5": { "name": "kram", "isVisible": true },
+	"6": { "name": "lark", "isVisible": true },
+	"7": { "name": "johb", "isVisible": true },
+	"8": { "name": "yolk", "isVisible": true },
+	"9": { "name": "wurb", "isVisible": true }
 }
